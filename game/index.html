@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — 120 Differences Across 12 Scenes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div id="brand">🏮 Twin Lanterns <span>双生灯塔</span></div>
+    <div id="sceneLabel">120 differences · 12 scenes</div>
+    <div id="remainBox"><div id="remainNum">10</div><div id="remainLab">LEFT TO FIND</div></div>
+    <div class="stat"><label>TIME</label><b id="timeVal">3:00</b></div>
+    <div class="stat"><label>SCORE</label><b id="scoreVal">0</b></div>
+    <div class="stat"><label>STREAK</label><b id="streakVal">×0</b></div>
+    <div class="stat"><label>HINTS</label><b id="hintVal">3</b></div>
+    <div id="hudBtns">
+      <button id="btnHint" title="Hint (H)">💡 Hint</button>
+      <button id="btnZoom" title="Zoom (Z)">🔍 1×</button>
+      <button id="btnPause" title="Pause (P)">⏸</button>
+      <button id="btnMute" title="Mute (M)">🔊</button>
+      <button id="btnHelp" title="Help">?</button>
+      <button id="btnHome" title="Scene map">🗺 Map</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <figure class="picWrap"><canvas id="picL" width="560" height="420"></canvas><figcaption>◀ ORIGINAL</figcaption></figure>
+    <figure class="picWrap"><canvas id="picR" width="560" height="420"></canvas><figcaption>TWIN ▶</figcaption></figure>
+    <div id="toast"></div>
+  </main>
+
+  <footer id="strip">
+    <div id="checklist"></div>
+    <div id="stripMsg">Click a difference in either picture. Wrong clicks cost time!</div>
+  </footer>
+
+  <div id="sysbar">12 scenes · 120 differences · 8 kinds of trick · 3 difficulties · ★★★ per scene (36★) · 📅 daily twin · ♾ endless · 🔍 zoom + magnifier · ⌨ arrows + Space · wrong click −5s</div>
+  <div id="overlay" class="hidden"><div id="panel"></div></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
